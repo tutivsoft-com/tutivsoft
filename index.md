@@ -30,7 +30,7 @@ WordHaze is a Windows app listed on the Microsoft Store. It helps review longer 
 *   **Key Features:**
     *   Create word-cloud images from text.
     *   Review frequent words in longer text.
-    *   Use it as an offline Windows app.
+    *   Render word clouds using the WordHaze rendering service.
 
 [![Get WordHaze from Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Install_WordHaze-blue?style=for-the-badge&logo=microsoft)](https://apps.microsoft.com/detail/9NG1T2K7BLJS?hl=en-us&gl=US)
 
@@ -59,7 +59,7 @@ WordHaze is a Windows app listed on the Microsoft Store. It helps review longer 
 
 ## Platform Support
 ### WordHaze runs on Windows
-WordHaze is an offline Windows app for creating word-cloud images from text.
+WordHaze runs on Windows and requires an internet connection to render word clouds.
 
 ---
 

@@ -35,7 +35,7 @@ Alberes Advanced Time Tracker is a native macOS menu bar app for people who want
 
 Most trackers force your day into arbitrary blocks. Alberes records down to the second so your logs reflect what actually happened. 
 
-[View Documentation](./documentation.md)
+[View Documentation](./documentation/)
 
 ---
 
@@ -43,7 +43,7 @@ Most trackers force your day into arbitrary blocks. Alberes records down to the 
 
 *   **Precision That Respects Reality:** 1-second interval logging for absolute precision. 
 *   **Built For Deep Work Systems:** Organize sessions into custom Chapters like Deep Work, Admin, Lesson, or Recovery, then see where your attention really went.
-*   **Local-First By Default:** Your raw time entries live on your Mac. Export to CSV or JSON whenever you want to analyze your history in your own tools.
+*   **Local-First By Default:** Your raw time entries live on your Mac.
 *   **Lightweight Enough To Stay Open:** Alberes lives in the menu bar with instant controls, keyboard shortcuts, and low-friction switching between Chapters.
 
 ## ✨ Core Features
@@ -71,7 +71,7 @@ View detailed statistics, timelines, and productivity patterns. Receive automate
 ## 🔒 Your Data, Your Control
 
 *   **No Cloud Lock-In:** Alberes is local-first and stores your entries on-device.
-*   **Export Everything:** Own your time data. Export your history to CSV or JSON.
+*   **Export Everything:** Own your time data. Export your history to CSV or JSON. If export is disabled, check your trial or subscription status in Billing & Plans.
 *   **Manual Adjustments:** Edit, split, or merge time blocks retroactively with 1-second precision.
 *   **Idle Detection:** Get prompted to assign idle time to a Chapter or discard it.
 
@@ -81,4 +81,4 @@ View detailed statistics, timelines, and productivity patterns. Receive automate
 
 ---
 
-[Check out the User Guide for detailed instructions](./documentation.md)
+[Check out the User Guide for detailed instructions](./documentation/)
